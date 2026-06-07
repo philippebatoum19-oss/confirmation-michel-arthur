@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Confirmation – Michel Arthur</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;600&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-text-size-adjust: 100%; }
+html, body { width: 100%; overflow-x: hidden; }
+body { background: #1A1209; color: #FAF6EE; font-family: Lato, sans-serif; font-weight: 300; }
+
+/* HERO */
+.hero { min-height: 100vh; display: -webkit-box; display: -ms-flexbox; display: flex; -webkit-box-orient: vertical; -webkit-box-direction: normal; -ms-flex-direction: column; flex-direction: column; -webkit-box-align: center; -ms-flex-align: center; align-items: center; -webkit-box-pack: center; -ms-flex-pack: center; justify-content: center; text-align: center; padding: 60px 20px 80px; background: radial-gradient(ellipse at 50% 0%, #3a2600 0%, #1A1209 60%); position: relative; }
+.cross { font-size: 48px; color: #C9A84C; margin-bottom: 24px; text-shadow: 0 0 30px rgba(201,168,76,0.5); }
+.subtitle { font-family: Cinzel, serif; font-size: 11px; letter-spacing: 0.3em; color: #C9A84C; text-transform: uppercase; margin-bottom: 16px; }
+.divider { display: -webkit-box; display: -ms-flexbox; display: flex; -webkit-box-align: center; -ms-flex-align: center; align-items: center; gap: 12px; width: 100%; max-width: 280px; margin: 0 auto 16px; }
+.divider-line { -webkit-box-flex: 1; -ms-flex: 1; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, #C9A84C, transparent); }
+.divider-diamond { width: 6px; height: 6px; background: #C9A84C; -webkit-transform: rotate(45deg); transform: rotate(45deg); }
+.hero-name { font-family: "Cormorant Garamond", serif; font-size: 64px; font-weight: 300; font-style: italic; line-height: 1.05; color: #FAF6EE; margin-bottom: 8px; }
+.hero-name span { display: block; font-style: normal; font-weight: 600; font-size: 0.6em; letter-spacing: 0.1em; color: #E8C97A; }
+
+
+
+.date-badge { display: inline-block; padding: 12px 28px; border: 1px solid #C9A84C; font-family: Cinzel, serif; font-size: 12px; letter-spacing: 0.2em; color: #C9A84C; margin-top: 24px; position: relative; }
+.date-badge::before { content:""; position:absolute; top:-4px; left:-4px; width:8px; height:8px; border-top:1px solid #C9A84C; border-left:1px solid #C9A84C; }
+.date-badge::after  { content:""; position:absolute; bottom:-4px; right:-4px; width:8px; height:8px; border-bottom:1px solid #C9A84C; border-right:1px solid #C9A84C; }
+
+/* SECTIONS */
+.section { padding: 60px 20px; max-width: 860px; margin: 0 auto; }
+.section-label { font-family: Cinzel, serif; font-size: 10px; letter-spacing: 0.4em; color: #C9A84C; text-transform: uppercase; text-align: center; margin-bottom: 10px; }
+.section-title { font-family: "Cormorant Garamond", serif; font-size: 36px; font-weight: 300; text-align: center; color: #FAF6EE; margin-bottom: 40px; }
+
+/* CITATION */
+.citation-block { text-align: center; padding: 50px 20px; background: linear-gradient(180deg, transparent, rgba(201,168,76,0.05) 50%, transparent); }
+.citation-mark { font-family: "Cormorant Garamond", serif; font-size: 80px; color: rgba(201,168,76,0.15); line-height: 0.5; display: block; margin-bottom: 20px; }
+.citation-text { font-family: "Cormorant Garamond", serif; font-size: 26px; font-style: italic; color: #E8C97A; max-width: 680px; margin: 0 auto; line-height: 1.6; }
+.citation-ref  { display: block; margin-top: 14px; font-family: Cinzel, serif; font-size: 10px; letter-spacing: 0.3em; color: #8B6914; text-transform: uppercase; }
+
+/* COUNTDOWN */
+.countdown-grid { display: -webkit-box; display: -ms-flexbox; display: flex; gap: 10px; -webkit-box-pack: center; -ms-flex-pack: center; justify-content: center; -ms-flex-wrap: wrap; flex-wrap: wrap; }
+.cd-item { display: -webkit-box; display: -ms-flexbox; display: flex; -webkit-box-orient: vertical; -webkit-box-direction: normal; -ms-flex-direction: column; flex-direction: column; -webkit-box-align: center; -ms-flex-align: center; align-items: center; gap: 8px; }
+.cd-num { font-family: "Cormorant Garamond", serif; font-size: 52px; font-weight: 300; color: #E8C97A; line-height: 1; width: 80px; height: 80px; display: -webkit-box; display: -ms-flexbox; display: flex; -webkit-box-align: center; -ms-flex-align: center; align-items: center; -webkit-box-pack: center; -ms-flex-pack: center; justify-content: center; border: 1px solid rgba(201,168,76,0.3); background: rgba(201,168,76,0.04); position: relative; }
+.cd-num::before { content:""; position:absolute; top:0; left:0; width:10px; height:10px; border-top:1px solid #C9A84C; border-left:1px solid #C9A84C; }
+.cd-num::after  { content:""; position:absolute; bottom:0; right:0; width:10px; height:10px; border-bottom:1px solid #C9A84C; border-right:1px solid #C9A84C; }
+.cd-label { font-family: Cinzel, serif; font-size: 8px; letter-spacing: 0.25em; color: #C9A84C; text-transform: uppercase; }
+.cd-sep { font-family: "Cormorant Garamond", serif; font-size: 48px; color: #8B6914; line-height: 1; -ms-flex-item-align: start; align-self: flex-start; padding-top: 14px; }
+
+/* DETAILS */
+.details-grid { display: -webkit-box; display: -ms-flexbox; display: flex; gap: 20px; -ms-flex-wrap: wrap; flex-wrap: wrap; margin-top: 24px; }
+.detail-card { -webkit-box-flex: 1; -ms-flex: 1 1 240px; flex: 1 1 240px; background: rgba(201,168,76,0.04); border: 1px solid rgba(201,168,76,0.2); padding: 28px; position: relative; }
+.detail-card::before { content:""; position:absolute; top:0; left:0; width:30px; height:30px; border-top:2px solid #C9A84C; border-left:2px solid #C9A84C; }
+.detail-icon { font-size: 26px; margin-bottom: 14px; display: block; }
+.detail-card h3 { font-family: Cinzel, serif; font-size: 10px; letter-spacing: 0.3em; color: #C9A84C; text-transform: uppercase; margin-bottom: 10px; }
+.detail-card p { font-family: "Cormorant Garamond", serif; font-size: 19px; font-style: italic; color: #FAF6EE; line-height: 1.5; }
+
+/* INVITATION */
+.invitation-text { font-family: "Cormorant Garamond", serif; font-size: 20px; line-height: 1.9; color: rgba(250,246,238,0.85); text-align: center; max-width: 700px; margin: 0 auto; }
+.invitation-text strong { color: #E8C97A; font-weight: 600; }
+
+/* SEPARATOR */
+.ornament-sep { display: -webkit-box; display: -ms-flexbox; display: flex; -webkit-box-align: center; -ms-flex-align: center; align-items: center; gap: 16px; -webkit-box-pack: center; -ms-flex-pack: center; justify-content: center; padding: 30px 0; }
+.ornament-sep-line { width: 60px; height: 1px; background: linear-gradient(90deg, transparent, rgba(201,168,76,0.4)); }
+.ornament-sep-line.rev { background: linear-gradient(90deg, rgba(201,168,76,0.4), transparent); }
+.ornament-sep-icon { color: #C9A84C; font-size: 16px; }
+
+/* RSVP */
+.rsvp-section { padding: 60px 20px; background: rgba(201,168,76,0.03); border-top: 1px solid rgba(201,168,76,0.1); border-bottom: 1px solid rgba(201,168,76,0.1); }
+.rsvp-form { max-width: 540px; margin: 0 auto; }
+.form-group { margin-bottom: 24px; }
+.form-group label { display: block; font-family: Cinzel, serif; font-size: 10px; letter-spacing: 0.3em; color: #C9A84C; text-transform: uppercase; margin-bottom: 10px; }
+.form-group input, .form-group select { width: 100%; background: transparent; border: none; border-bottom: 1px solid rgba(201,168,76,0.4); padding: 12px 0; color: #FAF6EE; font-family: "Cormorant Garamond", serif; font-size: 18px; outline: none; -webkit-appearance: none; -moz-appearance: none; appearance: none; border-radius: 0; }
+.form-group input::-webkit-input-placeholder { color: rgba(250,246,238,0.3); }
+.form-group input::-moz-placeholder { color: rgba(250,246,238,0.3); }
+.form-group input::placeholder { color: rgba(250,246,238,0.3); }
+.form-group select option { background: #1A1209; color: #FAF6EE; }
+.presence-label { display: block; font-family: Cinzel, serif; font-size: 10px; letter-spacing: 0.3em; color: #C9A84C; text-transform: uppercase; margin-bottom: 14px; }
+.presence-group { display: -webkit-box; display: -ms-flexbox; display: flex; gap: 12px; margin-bottom: 24px; -ms-flex-wrap: wrap; flex-wrap: wrap; }
+.presence-btn { -webkit-box-flex: 1; -ms-flex: 1 1 140px; flex: 1 1 140px; padding: 16px 10px; border: 1px solid rgba(201,168,76,0.3); background: transparent; color: #FAF6EE; font-family: Cinzel, serif; font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; cursor: pointer; -webkit-transition: all 0.3s; transition: all 0.3s; -webkit-appearance: none; border-radius: 0; }
+.presence-btn:active, .presence-btn:hover { border-color: #C9A84C; background: rgba(201,168,76,0.08); }
+.selected-yes { border-color: #C9A84C !important; background: rgba(201,168,76,0.12) !important; color: #E8C97A !important; }
+.selected-no  { border-color: rgba(201,168,76,0.5) !important; background: rgba(201,168,76,0.05) !important; color: rgba(250,246,238,0.6) !important; }
+.btn-submit { width: 100%; padding: 18px; background: transparent; border: 1px solid #C9A84C; color: #C9A84C; font-family: Cinzel, serif; font-size: 11px; letter-spacing: 0.35em; text-transform: uppercase; cursor: pointer; margin-top: 16px; -webkit-transition: all 0.3s; transition: all 0.3s; -webkit-appearance: none; border-radius: 0; }
+.btn-submit:active, .btn-submit:hover { background: #C9A84C; color: #1A1209; }
+.btn-submit:disabled { opacity: 0.6; cursor: not-allowed; }
+
+/* SUCCESS */
+.success-msg { display: none; text-align: center; padding: 36px 24px; border: 1px solid #C9A84C; position: relative; }
+.success-msg.show { display: block; }
+.success-msg::before { content:""; position:absolute; top:0; left:0; width:14px; height:14px; border-top:2px solid #C9A84C; border-left:2px solid #C9A84C; }
+.success-msg::after  { content:""; position:absolute; bottom:0; right:0; width:14px; height:14px; border-bottom:2px solid #C9A84C; border-right:2px solid #C9A84C; }
+.success-msg .check { font-size: 36px; margin-bottom: 14px; display: block; }
+.success-msg h3 { font-family: "Cormorant Garamond", serif; font-size: 26px; color: #E8C97A; font-style: italic; margin-bottom: 8px; }
+.success-msg p  { font-size: 13px; color: rgba(250,246,238,0.6); letter-spacing: 0.08em; line-height: 1.6; }
+
+/* CONTACT */
+.contact-section { text-align: center; padding: 50px 20px 70px; }
+.contact-section p { font-family: "Cormorant Garamond", serif; font-size: 18px; color: rgba(250,246,238,0.6); margin-bottom: 20px; font-style: italic; }
+.contact-numbers { display: -webkit-box; display: -ms-flexbox; display: flex; gap: 16px; -webkit-box-pack: center; -ms-flex-pack: center; justify-content: center; -ms-flex-wrap: wrap; flex-wrap: wrap; }
+.contact-num { font-family: Cinzel, serif; font-size: 13px; letter-spacing: 0.12em; color: #C9A84C; padding: 12px 20px; border: 1px solid rgba(201,168,76,0.3); text-decoration: none; display: inline-block; }
+.contact-num:active { background: rgba(201,168,76,0.08); }
+
+/* FOOTER */
+footer { text-align: center; padding: 28px 20px; border-top: 1px solid rgba(201,168,76,0.1); }
+footer p { font-family: Cinzel, serif; font-size: 9px; letter-spacing: 0.25em; color: rgba(201,168,76,0.4); text-transform: uppercase; }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="cross">✝</div>
+  <p class="subtitle">La Famille Batoum vous invite à célébrer</p>
+  <div class="divider"><div class="divider-line"></div><div class="divider-diamond"></div><div class="divider-line"></div></div>
+  <h1 class="hero-name">Michel<br><span>Arthur</span></h1>
+  <div class="divider" style="margin-top:16px"><div class="divider-line"></div><div class="divider-diamond"></div><div class="divider-line"></div></div>
+  <div class="date-badge">Confirmation &middot; 27 Juin 2026</div>
+</section>
+
+<!-- CITATION -->
+<div class="citation-block">
+  <span class="citation-mark">&ldquo;</span>
+  <p class="citation-text">Je suis le pain vivant descendu du ciel</p>
+  <span class="citation-ref">Jean 6, 51</span>
+</div>
+
+<!-- COUNTDOWN -->
+<section>
+  <div class="section">
+    <p class="section-label">Il reste</p>
+    <h2 class="section-title">Compte à Rebours</h2>
+    <div class="countdown-grid">
+      <div class="cd-item"><div class="cd-num" id="cd-days">00</div><span class="cd-label">Jours</span></div>
+      <span class="cd-sep">:</span>
+      <div class="cd-item"><div class="cd-num" id="cd-hours">00</div><span class="cd-label">Heures</span></div>
+      <span class="cd-sep">:</span>
+      <div class="cd-item"><div class="cd-num" id="cd-minutes">00</div><span class="cd-label">Minutes</span></div>
+      <span class="cd-sep">:</span>
+      <div class="cd-item"><div class="cd-num" id="cd-seconds">00</div><span class="cd-label">Secondes</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SEPARATOR -->
+<div class="ornament-sep"><div class="ornament-sep-line"></div><span class="ornament-sep-icon">&#10022;</span><div class="ornament-sep-line rev"></div></div>
+
+<!-- INVITATION -->
+<section>
+  <div class="section">
+    <p class="section-label">Message</p>
+    <h2 class="section-title">Notre invitation</h2>
+    <p class="invitation-text">
+      Entouré de toute la <strong>Famille Batoum</strong>, <strong>Michel Arthur</strong> recevra sa confirmation le
+      <strong>27 Juin 2026 à l&rsquo;église St-Pierre de Garoua.</strong><br><br>
+      Nous serions honorés de votre présence à la messe, ainsi qu&rsquo;au repas convivial qui suivra au domicile familial à 14h sis au quartier <strong>Marouaré</strong>.
+    </p>
+  </div>
+</section>
+
+<!-- SEPARATOR -->
+<div class="ornament-sep"><div class="ornament-sep-line"></div><span class="ornament-sep-icon">&#10022;</span><div class="ornament-sep-line rev"></div></div>
+
+<!-- DETAILS -->
+<section>
+  <div class="section">
+    <p class="section-label">Programme</p>
+    <h2 class="section-title">Détails de l&rsquo;événement</h2>
+    <div class="details-grid">
+      <div class="detail-card">
+        <span class="detail-icon">&#9962;</span>
+        <h3>La Messe</h3>
+        <p>Paroisse Saint-Pierre<br>Garoua<br><br>27 Juin 2026</p>
+      </div>
+      <div class="detail-card">
+        <span class="detail-icon">&#127373;</span>
+        <h3>La Réception</h3>
+        <p>Domicile familial<br>Quartier Marouaré<br><br>À partir de 14h</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEPARATOR -->
+<div class="ornament-sep"><div class="ornament-sep-line"></div><span class="ornament-sep-icon">&#10022;</span><div class="ornament-sep-line rev"></div></div>
+
+<!-- RSVP -->
+<section class="rsvp-section">
+  <div class="section" style="padding-top:0;padding-bottom:0;">
+    <p class="section-label">Répondre</p>
+    <h2 class="section-title">Confirmer votre présence</h2>
+    <div class="rsvp-form" id="rsvp-form-wrap">
+      <div class="form-group">
+        <label>Votre nom complet</label>
+        <input type="text" id="rsvp-name" placeholder="Prénom et Nom" autocomplete="name">
+      </div>
+      <div class="form-group">
+        <label>Nombre de personnes</label>
+        <select id="rsvp-count">
+          <option value="">Sélectionner</option>
+          <option value="1">1 personne</option>
+          <option value="2">2 personnes</option>
+          <option value="3">3 personnes</option>
+          <option value="4">4 personnes</option>
+          <option value="5+">5 personnes ou plus</option>
+        </select>
+      </div>
+      <span class="presence-label">Serez-vous présent(e) ?</span>
+      <div class="presence-group">
+        <button class="presence-btn" id="btn-yes" onclick="selectPresence('yes')">&#10003;&nbsp; Oui, je serai là</button>
+        <button class="presence-btn" id="btn-no"  onclick="selectPresence('no')">&#10007;&nbsp; Je ne pourrai pas</button>
+      </div>
+      <button class="btn-submit" id="btn-submit" onclick="submitRSVP()">Envoyer ma réponse</button>
+    </div>
+    <div class="success-msg" id="success-msg">
+      <span class="check">&#10022;</span>
+      <h3 id="success-title">Merci pour votre réponse !</h3>
+      <p id="success-body">Nous avons bien noté votre présence. À très bientôt !</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section">
+  <p>Pour toute question, n&rsquo;hésitez pas à nous contacter</p>
+  <div class="contact-numbers">
+    <a class="contact-num" href="tel:+237695322325">695 322 325</a>
+    <a class="contact-num" href="tel:+237698424184">698 424 184</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Confirmation de Michel Arthur &nbsp;&middot;&nbsp; 27 Juin 2026 &nbsp;&middot;&nbsp; Garoua</p>
+</footer>
+
+<script>
+// Countdown
+var eventDate = new Date("2026-06-27T14:00:00");
+function updateCountdown() {
+  var now = new Date();
+  var diff = eventDate - now;
+  if (diff <= 0) { return; }
+  var d = Math.floor(diff / 86400000);
+  var h = Math.floor((diff % 86400000) / 3600000);
+  var m = Math.floor((diff % 3600000) / 60000);
+  var s = Math.floor((diff % 60000) / 1000);
+  document.getElementById("cd-days").textContent    = String(d).padStart(2,"0");
+  document.getElementById("cd-hours").textContent   = String(h).padStart(2,"0");
+  document.getElementById("cd-minutes").textContent = String(m).padStart(2,"0");
+  document.getElementById("cd-seconds").textContent = String(s).padStart(2,"0");
+}
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+// RSVP
+var presence = null;
+function selectPresence(val) {
+  presence = val;
+  document.getElementById("btn-yes").className = "presence-btn" + (val === "yes" ? " selected-yes" : "");
+  document.getElementById("btn-no").className  = "presence-btn" + (val === "no"  ? " selected-no"  : "");
+}
+
+function submitRSVP() {
+  var name  = document.getElementById("rsvp-name").value.trim();
+  var count = document.getElementById("rsvp-count").value;
+  if (!name)     { alert("Veuillez entrer votre nom."); return; }
+  if (!presence) { alert("Veuillez indiquer si vous serez présent(e)."); return; }
+
+  var btn = document.getElementById("btn-submit");
+  btn.disabled = true;
+  btn.textContent = "Envoi en cours…";
+
+  var presenceLabel = presence === "yes" ? "Présent(e)" : "Absent(e)";
+
+  fetch("https://formspree.io/f/mwvjpgrk", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "Accept": "application/json" },
+    body: JSON.stringify({
+      nom: name,
+      presence: presenceLabel,
+      nombre_de_personnes: count || "Non précisé",
+      evenement: "Confirmation de Michel Arthur – 27 Juin 2026"
+    })
+  }).then(function(res) {
+    if (!res.ok) throw new Error("Erreur");
+    document.getElementById("rsvp-form-wrap").style.display = "none";
+    var prenom = name.split(" ")[0];
+    if (presence === "yes") {
+      document.getElementById("success-title").textContent = "Merci " + prenom + " !";
+      document.getElementById("success-body").textContent  = "Votre présence" + (count ? " (" + count + ")" : "") + " a bien été notée. Nous vous attendons avec joie le 27 Juin !";
+    } else {
+      document.getElementById("success-title").textContent = "Message reçu, " + prenom + ".";
+      document.getElementById("success-body").textContent  = "Nous sommes désolés de ne pas pouvoir vous compter parmi nous. Merci de nous avoir répondu.";
+    }
+    document.getElementById("success-msg").className = "success-msg show";
+  }).catch(function() {
+    btn.disabled = false;
+    btn.textContent = "Envoyer ma réponse";
+    alert("Une erreur est survenue. Veuillez réessayer ou contacter directement la famille.");
+  });
+}
+</script>
+</body>
+</html>
